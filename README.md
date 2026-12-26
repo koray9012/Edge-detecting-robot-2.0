@@ -132,7 +132,7 @@ The code can be found in repo: Edge Detecting Robot 2.0 Code
 
 ## Very important: The motors came with the chasis because they are a kit and also the cables arent exacly 30 bc i cut them up and soldered them 
 
-## Video for car demo ()
+## Video for car demo (https://youtu.be/p-qW3B75etc)
 
 ## Credits: 
 
